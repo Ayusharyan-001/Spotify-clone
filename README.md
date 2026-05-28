@@ -91,4 +91,4 @@ This project is made for educational purposes only. It is inspired by Spotify's 
 
 ## Author
 
-Made with care by **AAyush Aryan**.
+Made with care by **Ayush Aryan**.
